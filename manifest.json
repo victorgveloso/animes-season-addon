@@ -1,6 +1,6 @@
 {
   "id": "animes-season-addon",
-  "version": "1.21.1",
+  "version": "1.22.1",
   "name": "Animes' season",
   "description": "A catalog addon for the latest anime seasons",
   "logo": "https://styles.redditmedia.com/t5_yo4xr/styles/communityIcon_rv2fpnvbmfra1.png",
@@ -60,6 +60,7 @@
         {
           "name": "genre",
           "options": [
+            "2026",
             "2025",
             "2024",
             "2023",
@@ -101,6 +102,7 @@
         {
           "name": "genre",
           "options": [
+            "2026",
             "2025",
             "2024",
             "2023",
@@ -139,5 +141,5 @@
     "tt",
     "kitsu"
   ],
-  "lastUpdatedAt": "2026-12-01T22:56:17.292Z"
+  "lastUpdatedAt": "2027-01-01T13:01:51.958Z"
 }
